@@ -35,7 +35,17 @@ Zero-click analysis of five sample phishing and genuine emails with redacted ann
 
 ---
 
+### [Week 4 — Home Network Security Checklist](./week-4/) (`Project 04`)
+Privacy-redacted device inventory, before-and-after home network security checklist, observed laptop security posture evidence, router hardening & redaction guide, biggest risk summary, and remaining actions list.
+
+* **Home Network Security Checklist (with Evidence):** [`week-4/home-network-security-checklist.md`](./week-4/home-network-security-checklist.md) · [`PDF`](./week-4/home-network-security-checklist.pdf)
+* **Biggest Risk Found & Remaining Actions:** [`week-4/biggest-risk-and-remaining-actions.md`](./week-4/biggest-risk-and-remaining-actions.md) · [`PDF`](./week-4/biggest-risk-and-remaining-actions.pdf)
+* **Evidence Visuals:** [`week-4/screenshots/`](./week-4/screenshots/)
+
+---
+
 ## Submission Quick Links (After Pushing to GitHub)
 - **Week 1 Folder:** `https://github.com/mouni-16102006/InternCircle_CYBER-Intern/tree/main/week-1`
 - **Week 2 Folder:** `https://github.com/mouni-16102006/InternCircle_CYBER-Intern/tree/main/week-2`
 - **Week 3 Folder:** `https://github.com/mouni-16102006/InternCircle_CYBER-Intern/tree/main/week-3`
+- **Week 4 Folder:** `https://github.com/mouni-16102006/InternCircle_CYBER-Intern/tree/main/week-4`
