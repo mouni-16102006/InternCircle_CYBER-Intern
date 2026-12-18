@@ -25,6 +25,17 @@ Evaluation of a legacy password policy against **NIST SP 800-63B-4 (July 2025)**
 
 ---
 
+### [Week 3 — Phishing Email Analysis](./week-3/) (`Project 03`)
+Zero-click analysis of five sample phishing and genuine emails with redacted annotated screenshots, a checklist of warning signs, a safe reporting process, and a one-page staff awareness guide.
+
+* **Analysis Document (5 Annotated Emails & Warning Signs):** [`week-3/phishing-email-analysis.md`](./week-3/phishing-email-analysis.md) · [`PDF`](./week-3/phishing-email-analysis.pdf)
+* **Safe Reporting Process:** [`week-3/safe-reporting-process.md`](./week-3/safe-reporting-process.md) · [`PDF`](./week-3/safe-reporting-process.pdf)
+* **One-Page Staff Awareness Guide:** [`week-3/one-page-awareness-guide.md`](./week-3/one-page-awareness-guide.md) · [`PDF`](./week-3/one-page-awareness-guide.pdf) · [`PNG`](./week-3/one-page-awareness-guide.png)
+* **Annotated Screenshots (5):** [`week-3/screenshots/`](./week-3/screenshots/)
+
+---
+
 ## Submission Quick Links (After Pushing to GitHub)
 - **Week 1 Folder:** `https://github.com/mouni-16102006/InternCircle_CYBER-Intern/tree/main/week-1`
 - **Week 2 Folder:** `https://github.com/mouni-16102006/InternCircle_CYBER-Intern/tree/main/week-2`
+- **Week 3 Folder:** `https://github.com/mouni-16102006/InternCircle_CYBER-Intern/tree/main/week-3`
