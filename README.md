@@ -44,8 +44,19 @@ Privacy-redacted device inventory, before-and-after home network security checkl
 
 ---
 
+### [Week 5 — Linux Permissions and Hardening Lab](./week-5/) (`Project 05`)
+Disposable-VM Linux hardening lab covering users, groups, least-privilege permissions (`750`/`640` vs. why `chmod 777` is dangerous), service/port auditing (`ss -tulnp`), UFW firewall rule ordering, SSH daemon hardening, a reproducible Bash script, and lessons learned.
+
+* **Lab Report (Commands, Expected Results & Diagrams):** [`week-5/linux-permissions-hardening-lab-report.md`](./week-5/linux-permissions-hardening-lab-report.md) · [`PDF`](./week-5/linux-permissions-hardening-lab-report.pdf)
+* **Lessons Learned:** [`week-5/lessons-learned.md`](./week-5/lessons-learned.md) · [`PDF`](./week-5/lessons-learned.pdf)
+* **Reproducible VM Script:** [`week-5/scripts/run_hardening_lab.sh`](./week-5/scripts/run_hardening_lab.sh)
+* **Visual Diagrams:** [`week-5/screenshots/`](./week-5/screenshots/)
+
+---
+
 ## Submission Quick Links (After Pushing to GitHub)
 - **Week 1 Folder:** `https://github.com/mouni-16102006/InternCircle_CYBER-Intern/tree/main/week-1`
 - **Week 2 Folder:** `https://github.com/mouni-16102006/InternCircle_CYBER-Intern/tree/main/week-2`
 - **Week 3 Folder:** `https://github.com/mouni-16102006/InternCircle_CYBER-Intern/tree/main/week-3`
 - **Week 4 Folder:** `https://github.com/mouni-16102006/InternCircle_CYBER-Intern/tree/main/week-4`
+- **Week 5 Folder:** `https://github.com/mouni-16102006/InternCircle_CYBER-Intern/tree/main/week-5`
